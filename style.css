@@ -1,0 +1,14 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#010207;font-family:system-ui,sans-serif;color:#fff}
+canvas{display:block;width:100%;height:100%;touch-action:manipulation}
+[hidden]{display:none!important}
+#bar{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;gap:10px;padding:8px;border-radius:99px;background:rgba(10,10,18,.45);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:opacity .5s}
+#bar.off{opacity:0;pointer-events:none}
+#bar button{width:42px;height:42px;border:0;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center;cursor:pointer;padding:0}
+#bar button:hover{background:rgba(255,255,255,.2)}
+button:focus-visible,input:focus-visible{outline:2px solid #ffc48c}
+svg{width:21px;height:21px;fill:#fff}
+#welcome{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center}
+#welcome h1{margin:0;font-weight:300;font-size:clamp(28px,6vw,52px)}
+#welcome p{margin:0;max-width:34em;opacity:.8}
+#welcome input{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff;border-radius:99px;padding:10px 18px;text-align:center}
+#choose{background:#fff;color:#000;border:0;border-radius:99px;padding:12px 28px;font-size:16px;cursor:pointer}
